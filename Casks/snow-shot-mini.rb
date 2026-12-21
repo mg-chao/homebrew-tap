@@ -1,6 +1,6 @@
 cask "snow-shot-mini" do
-  version "1.9.2"
-  sha256 "2737e299469b5d575d83bc469fa466d6d63d96dfcce01dec309215ca6c139526"
+  version "1.9.3"
+  sha256 "c609c5d4f5cbf114d8382ec138047cfda6d00cb09fc83aafcd6a004aa3542e66"
 
   url "https://github.com/mg-chao/snow-shot/releases/download/v#{version}_snow-shot/snow-shot-mini-#{version}-macos-arm64-homebrew.tar.gz"
   name "Snow Shot Mini"
