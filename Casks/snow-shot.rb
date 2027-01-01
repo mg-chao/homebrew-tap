@@ -1,9 +1,9 @@
 cask "snow-shot" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.10.2"
-  sha256 arm:   "2ac65dbaa52f721b5a9476c7ab3f1d25c831194bbc7a460dd53cb7633c01dc9e",
-         intel: "58b0bd77080521215b9f4dcbe3f056c191b8e6ee0a0f01bd23ace2ba955db84d"
+  version "1.10.3"
+  sha256 arm:   "3c8f2b0da01514952a542580173ce4caaf5f9cb7a5b99c92da6bd9dd18980ae5",
+         intel: "9ac9589fb0bb30b3ac4610779b4e5332d668822cb0f060c0798cb8e32e6b4176"
 
   url "https://github.com/mg-chao/snow-shot/releases/download/v#{version}_snow-shot/snow-shot-#{version}-macos-#{arch}-homebrew.tar.gz"
   name "Snow Shot"
